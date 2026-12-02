@@ -59,6 +59,7 @@
 - [TeX](#tex)
 - [TypeScript](#typescript)
 - [Typst](#typst)
+- [VHDL](#vhdl)
 - [Vala](#vala)
 - [Verilog](#verilog)
 - [Vue](#vue)
@@ -956,7 +957,6 @@
 - [faultaddr/3DViewer](https://github.com/faultaddr/3DViewer) - 3DViewer For Researchers
 - [nightn/CloudViewer](https://github.com/nightn/CloudViewer) - A cross-platform point cloud visualization software powered by PCL and Qt.
 - [doubleZ0108/Play-with-NVIDIA-Jetson-Nano](https://github.com/doubleZ0108/Play-with-NVIDIA-Jetson-Nano) - Try Edge Computing devices from scratch --- NVIDIA Jetson Nano
-- [Xilinx/Vitis_Model_Composer](https://github.com/Xilinx/Vitis_Model_Composer) - Vitis Model Composer Examples and Tutorials
 - [MegEngine/MegCC](https://github.com/MegEngine/MegCC) - MegCC是一个运行时超轻量，高效，移植简单的深度学习模型编译器
 - [LiuXiaolong19920720/simple_net](https://github.com/LiuXiaolong19920720/simple_net) - A simple deep neural network implemented in C++，based with OpenCV Mat matrix class
 - [hku-mars/STD](https://github.com/hku-mars/STD) - A 3D point cloud descriptor for place recognition
@@ -1801,6 +1801,7 @@
 
 ## Others 
 
+- [git-jiadong/wechatDataBackup](https://github.com/git-jiadong/wechatDataBackup) - 
 - [AlexGeControl/2025-Shanghai-AI-Engineer-Certification](https://github.com/AlexGeControl/2025-Shanghai-AI-Engineer-Certification) - Training materials for 2025 Shanghai AI Engineer Certification
 - [meituan-longcat/LongCat-2.0](https://github.com/meituan-longcat/LongCat-2.0) - 
 - [NVlabs/LocateAnything3D](https://github.com/NVlabs/LocateAnything3D) - 
@@ -3782,7 +3783,7 @@
 - [autonomousvision/transfuser](https://github.com/autonomousvision/transfuser) - [PAMI'23] TransFuser: Imitation with Transformer-Based Sensor Fusion for Autonomous Driving; [CVPR'21] Multi-Modal Fusion Transformer for End-to-End Autonomous Driving
 - [Spark001/AsymmNet](https://github.com/Spark001/AsymmNet) - [MAI@CVPR 2021] AsymmNet: Towards ultralight convolution neural networks using asymmetrical bottlenecks.
 - [Arthur151/SOTA-on-monocular-3D-pose-and-shape-estimation](https://github.com/Arthur151/SOTA-on-monocular-3D-pose-and-shape-estimation) - State-of-the-art methods on monocular 3D pose estimation / 3D mesh recovery
-- [MMCheng/SSPC-Net](https://github.com/MMCheng/SSPC-Net) - Semi-supervised Seam
+- [MingmeiCheng/SSPC-Net](https://github.com/MingmeiCheng/SSPC-Net) - Semi-supervised Seam
 - [Vegeta2020/SE-SSD](https://github.com/Vegeta2020/SE-SSD) - SE-SSD: Self-Ensembling Single-Stage Object Detector From Point Cloud, CVPR 2021.
 - [CVMI-Lab/PAConv](https://github.com/CVMI-Lab/PAConv) - (CVPR 2021) PAConv: Position Adaptive Convolution with Dynamic Kernel Assembling on Point Clouds
 - [ShiQiu0419/GBNet](https://github.com/ShiQiu0419/GBNet) - Geometric Back-projection Network for Point Cloud Classification (IEEE Transactions on Multimedia, TMM 2021)
@@ -4388,6 +4389,10 @@
 ## Typst 
 
 - [parallel101/cppguidebook](https://github.com/parallel101/cppguidebook) - 小彭老师领衔编写，现代C++的中文百科全书
+
+## VHDL 
+
+- [Xilinx/Vitis_Model_Composer](https://github.com/Xilinx/Vitis_Model_Composer) - Vitis Model Composer Examples and Tutorials
 
 ## Vala 
 
