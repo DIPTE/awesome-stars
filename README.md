@@ -206,7 +206,7 @@
 - [Derekduke/facemask_detect](https://github.com/Derekduke/facemask_detect) - 基于C++使用华为MindSpore Lite实现口罩检测算法的端侧部署，使用Tensorflow Lite的Python接口在上位机做了模型验证
 - [hgpvision/darknet](https://github.com/hgpvision/darknet) - darknet深度学习框架源码分析：详细中文注释，涵盖框架原理与实现语法分析
 - [pjreddie/darknet](https://github.com/pjreddie/darknet) - Convolutional Neural Networks
-- [BBuf/Darknet](https://github.com/BBuf/Darknet) - Source-code notes for AlexeyAB Darknet (legacy)
+- [BBuf/Darknet](https://github.com/BBuf/Darknet) - Source-reading notes for AlexeyAB Darknet and the GiantPandaCV walkthrough of YOLO internals.
 - [ChenCVer/darknet](https://github.com/ChenCVer/darknet) - Darknet(AB版)框架源码解析：详尽的中文注释(逐句)和原理分析！
 - [kraiskil/onnx2c](https://github.com/kraiskil/onnx2c) - Open Neural Network Exchange to C compiler.
 - [herumi/xbyak](https://github.com/herumi/xbyak) - A JIT assembler for x86/x64 architectures supporting the latest instruction set extensions such as AVX10.2 and ACE
@@ -1355,7 +1355,7 @@
 - [uga-ssrl/SSRLCV](https://github.com/uga-ssrl/SSRLCV) - The UGA SSRL's Computer Vision Software Collection
 - [Abyssaledge/TorchEx](https://github.com/Abyssaledge/TorchEx) - Collection of PyTorch customized operators.
 - [jingyue202205/SE-SSD-AI-TRT](https://github.com/jingyue202205/SE-SSD-AI-TRT) - SE-SSD ALL IN TensorRT,NMS not implemented in TensorRT,implemented in c++
-- [BBuf/how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) - how to optimize some algorithm in cuda.
+- [BBuf/how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) - CUDA kernel experiments, annotated reductions, and field notes on CuTe, Triton, and LLM inference.
 - [jingyue202205/CIA-SSD-AI-TRT](https://github.com/jingyue202205/CIA-SSD-AI-TRT) - CIA-SSD ALL IN TensorRT,NMS not implemented in TensorRT,implemented in c++
 - [rscgg37248/DeepStream6.0_Yolov5-6.0](https://github.com/rscgg37248/DeepStream6.0_Yolov5-6.0) - 基于DeepStream6.0和yolov5-6.0的目标检测
 - [xuqiantong/CUDA-Winograd](https://github.com/xuqiantong/CUDA-Winograd) - Fast CUDA Kernels for ResNet Inference.
@@ -3073,7 +3073,7 @@
 - [hht1996ok/GAM](https://github.com/hht1996ok/GAM) - GAM : Gradient Attention Module of Optimization for Point Clouds Analysis (AAAI2023)
 - [Serenos/LWSIS](https://github.com/Serenos/LWSIS) - An official implementation of AAAI2023 paper "LWSIS: LiDAR-guided Weakly Supervised Instance Segmentation for Autonomous Driving"
 - [hailanyi/TED](https://github.com/hailanyi/TED) - Transformation-Equivariant 3D Object Detection for Autonomous Driving
-- [BBuf/tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn) - compiler learning resources collect.
+- [BBuf/tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn) - Hands-on TVM and MLIR experiments, compiler lowering walkthroughs, and an annotated reading list.
 - [opendr-eu/opendr](https://github.com/opendr-eu/opendr) - A modular, open and non-proprietary toolkit for core robotic functionalities by harnessing deep learning
 - [jose-zhou/openPCDetExportONNX](https://github.com/jose-zhou/openPCDetExportONNX) - 
 - [ibaiGorordo/ONNX-CenterSnap-6D-Pose-and-Shape-Estimation](https://github.com/ibaiGorordo/ONNX-CenterSnap-6D-Pose-and-Shape-Estimation) - Python scripts for performing 6D pose estimation and shape reconstruction using the CenterSnap model in ONNX
@@ -3373,7 +3373,7 @@
 - [wangzy22/P2P](https://github.com/wangzy22/P2P) - [NeurIPS 2022 Spotlight] P2P: Tuning Pre-trained Image Models for Point Cloud Analysis with Point-to-Pixel Prompting
 - [google-research/deeplab2](https://github.com/google-research/deeplab2) - DeepLab2 is a TensorFlow library for deep labeling, aiming to provide a unified and state-of-the-art TensorFlow codebase for dense pixel labeling tasks.
 - [aleksandrkim61/PolarMOT](https://github.com/aleksandrkim61/PolarMOT) - Official code for "PolarMOT: How Far Can Geometric Relations Take Us in 3D Multi-Object Tracking?" [ECCV 2022]
-- [BBuf/onnx2X](https://github.com/BBuf/onnx2X) - ONNX2Pytorch
+- [BBuf/onnx2X](https://github.com/BBuf/onnx2X) - Historical ONNX-to-PyTorch conversion experiments with graph simplification, ONNX Runtime checks and 12 model case records.
 - [david-knigge/ccnn](https://github.com/david-knigge/ccnn) - Code repository of the paper "Modelling Long Range Dependencies in ND: From Task-Specific to a General Purpose CNN" https://arxiv.org/abs/2301.10540.
 - [JIA-Lab-research/FocalsConv](https://github.com/JIA-Lab-research/FocalsConv) - Focal Sparse Convolutional Networks for 3D Object Detection (CVPR 2022, Oral)
 - [JIA-Lab-research/DeepVision3D](https://github.com/JIA-Lab-research/DeepVision3D) - DeepVision3D is an open source toolbox for point-cloud understanding.
