@@ -2577,6 +2577,7 @@
 
 ## others 
 
+- [hku-mars/FAST-LIVO-RS](https://github.com/hku-mars/FAST-LIVO-RS) - Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry
 - [git-jiadong/wechatDataBackup](https://github.com/git-jiadong/wechatDataBackup) - 
 - [jghh2/GPDXmonitor](https://github.com/jghh2/GPDXmonitor) - QT写的股票高抛低吸监控软件
 - [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
