@@ -312,7 +312,7 @@
 - [liuxinhai/Point2Sequence](https://github.com/liuxinhai/Point2Sequence) - Point2Sequence: Learning the Shape Representation of 3D Point Clouds with an Attention-based Sequence to Sequence Network
 - [anshulpaigwar/Pointwise-Convolutional-Neural-Network](https://github.com/anshulpaigwar/Pointwise-Convolutional-Neural-Network) - PyTorch implementation of Pointwise Convolutional Neural Networks in CVPR 2018.
 - [isl-org/Open3D](https://github.com/isl-org/Open3D) - Open3D: A Modern Library for 3D Data Processing
-- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful single file wavefront obj loader
+- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful wavefront obj library
 - [RBirkeland/MVCNN-PyTorch](https://github.com/RBirkeland/MVCNN-PyTorch) - 
 - [lijx10/SO-Net](https://github.com/lijx10/SO-Net) - SO-Net: Self-Organizing Network for Point Cloud Analysis, CVPR2018
 - [PyMesh/PyMesh](https://github.com/PyMesh/PyMesh) - Geometry Processing Library for Python
@@ -685,7 +685,7 @@
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) - Cross-platform, customizable ML solutions for live and streaming media.
 - [CGAL/cgal](https://github.com/CGAL/cgal) - The public CGAL repository, see the README below
 - [CKchaos/scn2pointcloud_tool](https://github.com/CKchaos/scn2pointcloud_tool) - The toolbox implements the data conversion from CAD models (such as .obj/.off file) to point cloud(surface voxels) with RGB value and labels.
-- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful single file wavefront obj loader
+- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful wavefront obj library
 - [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) - Point Cloud Library (PCL)
 
 ## c-sharp 
@@ -1112,7 +1112,7 @@
 - [RaymondZuo301/cmake_example](https://github.com/RaymondZuo301/cmake_example) - This is an example of CMake & C++ project.
 - [isl-org/Open3D](https://github.com/isl-org/Open3D) - Open3D: A Modern Library for 3D Data Processing
 - [CGAL/cgal](https://github.com/CGAL/cgal) - The public CGAL repository, see the README below
-- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful single file wavefront obj loader
+- [tinyobjloader/tinyobjloader](https://github.com/tinyobjloader/tinyobjloader) - Tiny but powerful wavefront obj library
 - [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) - Point Cloud Library (PCL)
 - [szad670401/HyperLPR](https://github.com/szad670401/HyperLPR) - High Performance Chinese License Plate Recognition Framework.
 - [fo40225/tensorflow-windows-wheel](https://github.com/fo40225/tensorflow-windows-wheel) - Tensorflow prebuilt binary for Windows
@@ -2581,6 +2581,8 @@
 
 ## others 
 
+- [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) - ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
+- [zuoliangyu/cc-switch-web](https://github.com/zuoliangyu/cc-switch-web) - ccswitch的web分支
 - [hku-mars/FAST-LIVO-RS](https://github.com/hku-mars/FAST-LIVO-RS) - Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry
 - [git-jiadong/wechatDataBackup](https://github.com/git-jiadong/wechatDataBackup) - 
 - [jghh2/GPDXmonitor](https://github.com/jghh2/GPDXmonitor) - QT写的股票高抛低吸监控软件
