@@ -5453,8 +5453,8 @@
 - [zxxml/PyFaceDet](https://github.com/zxxml/PyFaceDet) - PyFaceDet is a Python wrapper of libfacedetection. PyFaceDet 是 libfacedetection 人性化的 Python 封装。
 - [zuoqing1988/ZQCNN-MTCNN-vs-libfacedetection](https://github.com/zuoqing1988/ZQCNN-MTCNN-vs-libfacedetection) - 对比ZQCNN-MTCNN与libfacedetection
 - [zuoqing1988/ZQCNN](https://github.com/zuoqing1988/ZQCNN) - 一款推理框架，同时有很多有用的demo，觉得好用请点星啊
-- [ShiqiYu/libfacedetection.train](https://github.com/ShiqiYu/libfacedetection.train) - The training program for libfacedetection for face detection and 5-landmark detection.
-- [ShiqiYu/libfacedetection](https://github.com/ShiqiYu/libfacedetection) - An open source library for face detection in images. The face detection speed can reach 1000FPS.
+- [ShiqiYu/YuNet.train](https://github.com/ShiqiYu/YuNet.train) - Official PyTorch training framework for YuNet: lightweight face detection, facial landmarks, pose estimation and model export. Formerly libfacedetection.train.
+- [ShiqiYu/YuNet](https://github.com/ShiqiYu/YuNet) - Tiny, fast and accurate face detection for CPUs and edge devices. C/C++, Rust and ONNX. Formerly libfacedetection.
 - [bingonline/QTPrj2](https://github.com/bingonline/QTPrj2) - 
 - [xiaolong361/HiPlayer](https://github.com/xiaolong361/HiPlayer) - Hi Player Project.
 - [xiaolong361/PCL_Visualizer](https://github.com/xiaolong361/PCL_Visualizer) - PCL Visualizer Demo in VS2017+Qt5.12.0
