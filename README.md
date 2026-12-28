@@ -178,7 +178,7 @@
 - [autoas/as](https://github.com/autoas/as) - Simple AUTOSAR Basic Software
 - [armink/FreeModbus_Slave-Master-RTT-STM32](https://github.com/armink/FreeModbus_Slave-Master-RTT-STM32) - Add master mode to FreeModbus. | 在 FreeModbus 中添加主机模式
 - [but0n/Avem](https://github.com/but0n/Avem) - 🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC]
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVGL XML using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and 
 - [k0suke-murakami/autoware_perception](https://github.com/k0suke-murakami/autoware_perception) - 
 - [lz4/lz4](https://github.com/lz4/lz4) - Extremely Fast Compression algorithm
 - [unicap/unicap](https://github.com/unicap/unicap) - unicap provides a uniform interface to video capture devices.
@@ -881,7 +881,7 @@
 - [TarcisioLOliveira/PointCloud](https://github.com/TarcisioLOliveira/PointCloud) - Simple OpenGL/C++ point cloud implementation
 - [ethz-asl/volumetric_mapping](https://github.com/ethz-asl/volumetric_mapping) - A repository for 3D volumetric (occupancy) maps, providing a generic interface for disparity map and pointcloud insertion, and support for custom sensor error models.
 - [sining1989/PointCloudTools](https://github.com/sining1989/PointCloudTools) - PointCloudTools是一款在Windows平台基于VS2017、Qt5.9.5、PCL1.8.1、VTK8.0.0源码编译开发的专门处理点云（.pcd、.ply、.obj等格式）文件的可视化工具。 该工具点云可视化使用的是vtk8.0.0编译生成的QVTKWidget窗口控件，使用PCL可以对点云进行滤波(filter)、特征提取(features)、关键点(keypoint)、 分割(
-- [latte-z/PointCloudTool](https://github.com/latte-z/PointCloudTool) - 基于Qt和PCL开发的点云处理软件
+- [Faintnotion/PointCloudTool](https://github.com/Faintnotion/PointCloudTool) - 基于Qt和PCL开发的点云处理软件
 - [Maswor/PointCloud-Skeletonization](https://github.com/Maswor/PointCloud-Skeletonization) - Algorithm to extract the visual skeleton of the scanned objects. Mirror from the research group's private repo.
 - [akhilthomas17/pointcloud-landmarks-extractor](https://github.com/akhilthomas17/pointcloud-landmarks-extractor) - Tools to detect and classify landmarks (currently, trees and pole-like objects) from point cloud data
 - [GuYufeng93/Pointcloud-to-Images](https://github.com/GuYufeng93/Pointcloud-to-Images) - An algorithm for projecting three-dimensional laser point cloud data into serialized two-dimensional images.
